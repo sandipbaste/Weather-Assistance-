@@ -1,0 +1,39 @@
+## 📋 Prerequisites
+
+- **Python 3.13**
+- **Node.js 18+** and npm/yarn
+- **Google AI API Key** (for Gemini)[citation:3]
+- **OpenWeatherMap API Key** (for weather data)[citation:1][citation:7]
+
+##  Quick Start
+
+### 1. Clone and Setup
+
+```bash
+git clone <repository-url>
+```
+## Frontend Run Command
+```
+cd frontend
+
+npm install
+
+
+npm install lucide-react
+npm install react-icons
+npm install axios
+
+npm run dev
+```
+
+## Backend Run Command
+```
+
+cd backend
+
+py -3.13 -m venv venv
+
+pip install -r requirements.txt
+
+uvicorn main:app --reload
+```
