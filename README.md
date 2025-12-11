@@ -23,6 +23,8 @@ npm install lucide-react
 npm install react-icons
 npm install axios
 
+npm install tailwindcss @tailwindcss/vite
+
 npm run dev
 ```
 
@@ -37,6 +39,7 @@ pip install -r requirements.txt
 
 uvicorn main:app --reload
 ```
+
 
 
 ##  When user says:
