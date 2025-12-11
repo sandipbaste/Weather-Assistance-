@@ -37,3 +37,17 @@ pip install -r requirements.txt
 
 uvicorn main:app --reload
 ```
+
+
+##  When user says:
+```
+"temperature in pune"
+
+"weather in delhi"
+
+"pune temp?"
+
+"how hot is mumbai today?"
+
+bro what's the climate in Hyderabad right now?
+```
